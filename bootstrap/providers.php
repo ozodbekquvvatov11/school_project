@@ -1,0 +1,28 @@
+<?php
+
+return [
+    App\Providers\AcademicYearServiceProvider::class,
+    App\Providers\AnnouncementServiceProvider::class,
+    App\Providers\AppServiceProvider::class,
+    App\Providers\AttendanceServicePr::class,
+    App\Providers\AuthServiceProvider::class,
+    App\Providers\BehaviorRecordServiceProvider::class,
+    App\Providers\ClassSubjectTeacherServiceProvider::class,
+    App\Providers\ExamScoreServiceProvider::class,
+    App\Providers\ExamServiceProvider::class,
+    App\Providers\GradingRangeServiceProvider::class,
+    App\Providers\GradingSchemeServiceProvider::class,
+    App\Providers\HomeworkServiceProvider::class,
+    App\Providers\ParentModelServiceProvider::class,
+    App\Providers\ParentServiceProvider::class,
+    App\Providers\RoleServiceProvider::class,
+    App\Providers\SchoolClassServiceProvider::class,
+    App\Providers\SectionServiceProvider::class,
+    App\Providers\SettingServiceProvider::class,
+    App\Providers\StudentDocumentServiceProvider::class,
+    App\Providers\StudentRemarkServiceProvider::class,
+    App\Providers\StudentServiceProvider::class,
+    App\Providers\SubjectServiceProvider::class,
+    App\Providers\TeacherServiceProvider::class,
+    App\Providers\TimetableServiceProvider::class,
+];
